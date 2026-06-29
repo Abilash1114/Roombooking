@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in — Solace Hotel & Suites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-text"><strong>Solace</strong><span>HOTEL &amp; SUITES</span></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="btn btn-ghost">← Back to home</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container auth-shell">
+    <div class="auth-grid">
+
+      <div class="auth-visual">
+        <div>
+          <p class="eyebrow" style="color:#BFD3F5;">Member access</p>
+        </div>
+        <p class="auth-quote">"Every return guest gets the same room, the same pillow, the same view. That's the whole loyalty programme."</p>
+        <span class="auth-sign">— Front desk, Solace Hotel</span>
+      </div>
+
+      <div class="auth-form-side">
+        <h1>Welcome back</h1>
+        <p class="lede">Sign in to view your bookings, save rooms, and check in faster next time.</p>
+
+        <form class="form-stack" action="#" method="post">
+          <div class="field full">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field full">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required>
+          </div>
+          <div class="form-row-between">
+            <label style="display:flex; align-items:center; gap:8px; font-weight:500; color:var(--color-text-soft);">
+              <input type="checkbox" name="remember" style="width:auto;"> Remember me
+            </label>
+            <a href="#">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+
+        <div class="divider">or</div>
+
+        <p class="auth-register">New to Solace? <a href="#">Register for an account</a></p>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+</body>
+</html>

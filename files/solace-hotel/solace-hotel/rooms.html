@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms &amp; Suites — Solace Hotel & Suites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-text"><strong>Solace</strong><span>HOTEL &amp; SUITES</span></span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html" class="is-active">Rooms</a></li>
+        <li><a href="room-details.html">Room Details</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="login.html" class="btn btn-ghost">Sign in</a>
+        <a href="rooms.html" class="btn btn-primary">Book a room</a>
+      </div>
+    </nav>
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
+  </div>
+</header>
+
+<main>
+  <section class="container page-intro">
+    <p class="eyebrow">42 rooms, six types</p>
+    <h1>Rooms &amp; Suites</h1>
+    <p class="lede">Every room ships with the same key: blackout curtains, a fast shower, and a desk that doesn't wobble. Pick by size, view, or simply by price.</p>
+
+    <div class="filter-bar">
+      <span class="filter-chip is-active">All rooms</span>
+      <span class="filter-chip">Single</span>
+      <span class="filter-chip">Double</span>
+      <span class="filter-chip">Twin</span>
+      <span class="filter-chip">Suite</span>
+      <span class="filter-chip">Harbour view</span>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:32px;">
+    <div class="container room-grid">
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Harbour View King room">
+          <span class="room-tag">Harbour View</span>
+        </div>
+        <div class="room-body">
+          <h3>Harbour View King</h3>
+          <div class="room-meta"><span>1 King Bed</span><span>·</span><span>32 m²</span><span>·</span><span>Sleeps 2</span></div>
+          <div class="room-foot">
+            <div class="room-price"><strong>₹6,400</strong> <span>/ night</span></div>
+            <a href="room-details.html" class="btn btn-primary">Book now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80" alt="Garden Twin room with two single beds">
+          <span class="room-tag">Garden Twin</span>
+        </div>
+        <div class="room-body">
+          <h3>Garden Twin Room</h3>
+          <div class="room-meta"><span>2 Twin Beds</span><span>·</span><span>28 m²</span><span>·</span><span>Sleeps 2</span></div>
+          <div class="room-foot">
+            <div class="room-price"><strong>₹4,800</strong> <span>/ night</span></div>
+            <a href="room-details.html" class="btn btn-primary">Book now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=80" alt="The Solace Suite with separate living room">
+          <span class="room-tag">Suite</span>
+        </div>
+        <div class="room-body">
+          <h3>The Solace Suite</h3>
+          <div class="room-meta"><span>1 King Bed</span><span>·</span><span>48 m²</span><span>·</span><span>Sleeps 3</span></div>
+          <div class="room-foot">
+            <div class="room-price"><strong>₹9,200</strong> <span>/ night</span></div>
+            <a href="room-details.html" class="btn btn-primary">Book now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=80" alt="Compact Single room with desk and city view">
+          <span class="room-tag">Single</span>
+        </div>
+        <div class="room-body">
+          <h3>The Single</h3>
+          <div class="room-meta"><span>1 Queen Bed</span><span>·</span><span>20 m²</span><span>·</span><span>Sleeps 1</span></div>
+          <div class="room-foot">
+            <div class="room-price"><strong>₹3,400</strong> <span>/ night</span></div>
+            <a href="room-details.html" class="btn btn-primary">Book now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80" alt="Double Deluxe room with warm wood tones">
+          <span class="room-tag">Double</span>
+        </div>
+        <div class="room-body">
+          <h3>Double Deluxe</h3>
+          <div class="room-meta"><span>1 Queen Bed</span><span>·</span><span>26 m²</span><span>·</span><span>Sleeps 2</span></div>
+          <div class="room-foot">
+            <div class="room-price"><strong>₹5,100</strong> <span>/ night</span></div>
+            <a href="room-details.html" class="btn btn-primary">Book now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card">
+        <div class="room-media">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Penthouse Suite with panoramic harbour view">
+          <span class="room-tag">Penthouse</span>
+        </div>
+        <div class="room-body">
+          <h3>Penthouse Harbour Suite</h3>
+          <div class="room-meta"><span>1 King Bed</span><span>·</span><span>60 m²</span><span>·</span><span>Sleeps 3</span></div>
+          <div class="room-foot">
+            <div class="room-price"><strong>₹12,500</strong> <span>/ night</span></div>
+            <a href="room-details.html" class="btn btn-primary">Book now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand">
+        <span class="brand-mark"></span>
+        <strong>Solace Hotel &amp; Suites</strong>
+      </div>
+      <p>42 rooms on the Chennai waterfront. Quiet by design, open around the clock.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="room-details.html">Room details</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Guest</h4>
+      <ul>
+        <li><a href="login.html">Sign in</a></li>
+        <li><a href="login.html">Register</a></li>
+        <li><a href="#">Help centre</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reach us</h4>
+      <ul>
+        <li><a href="#">+91 44 4000 1200</a></li>
+        <li><a href="#">stay@solacehotel.example</a></li>
+        <li><a href="#">ECR Road, Chennai</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Solace Hotel &amp; Suites. All rights reserved.</span>
+    <span>Built with HTML &amp; CSS only.</span>
+  </div>
+</footer>
+
+</body>
+</html>
